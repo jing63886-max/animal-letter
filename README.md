@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://animal1-jinger-d4gvvc99c7a8780aa.webapps.tcloudbase.com/">
-    <img src="./assets/hero.png" alt="黄油色背景上，一只猫、一只兔子和一只熊依偎在一起" width="720">
+    <img src="./hero.png" alt="黄油色背景上，一只猫、一只兔子和一只熊依偎在一起" width="720">
   </a>
 </p>
 
@@ -35,7 +35,7 @@
 ## 谁会给你写信？
 
 <p align="center">
-  <img src="./assets/animals-atlas-v2.png" alt="十六种动物的铅笔速写，包括猫、小狗、狐狸、鹿、水獭、兔子和企鹅" width="540">
+  <img src="./animals-atlas-v2.png" alt="十六种动物的铅笔速写，包括猫、小狗、狐狸、鹿、水獭、兔子和企鹅" width="540">
 </p>
 
 有人像**把普通一天过得有意思的水獭**，有人像**把想法一步步做成的海狸**，也有人像**按自己的节奏走到终点的乌龟**。如果几种气质很接近，来信也会写到它们重叠的地方。
