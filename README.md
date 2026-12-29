@@ -48,15 +48,4 @@
 
 *这是一份用于自我探索的趣味问卷。动物是创作角色，结果也会随着你的选择而变化。*
 
-<details>
-<summary><strong>在本地运行</strong></summary>
 
-项目使用 HTML、CSS 和原生 JavaScript，无需安装前端依赖。在项目目录中启动静态服务器。
-
-```sh
-python -m http.server 8000
-```
-
-然后打开 <http://localhost:8000>。浏览器会从同目录读取题库 `quiz.json`。
-
-</details>
